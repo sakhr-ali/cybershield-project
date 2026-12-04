@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اختبر وعيك وتواصل | CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🛡️ CyberShield</div>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="tools.html">أدوات الحماية</a></li>
+      <li><a href="contact.html" class="active">اختبر وعيك وتواصل</a></li>
+    </ul>
+    <button id="theme-toggle" class="theme-btn">🌙 الوضع الليلي</button>
+  </nav>
+
+  <main class="container">
+    <!-- اختبار سريع -->
+    <section class="tool-box">
+      <h2>سؤال سريع في الأمن السيبراني</h2>
+      <p>وصلك بريد إلكتروني يطلب تحديث كلمة مرور حسابك البنكي فوراً عبر رابط مرفق، ما التصرف الصحيح؟</p>
+      <div class="quiz-options">
+        <button class="btn secondary-btn quiz-btn" data-correct="false">الضغط على الرابط وإدخال البيانات بسرعة</button>
+        <button class="btn secondary-btn quiz-btn" data-correct="true">تجاهل الرابط والتوجه للموقع الرسمي للبنك يدوياً</button>
+        <button class="btn secondary-btn quiz-btn" data-correct="false">إعادة إرسال الرسالة للأصدقاء للتأكد</button>
+      </div>
+      <p id="quiz-feedback" class="strength-result"></p>
+    </section>
+
+    <!-- نموذج تواصل أو استفسار أمني -->
+    <section class="tool-box" style="margin-top: 25px;">
+      <h2>أرسل استفسارك الأمني</h2>
+      <form id="contact-form">
+        <label for="user-name">الاسم الكامل:</label>
+        <input type="text" id="user-name" placeholder="اكتب اسمك..." required>
+
+        <label for="user-email">البريد الإلكتروني:</label>
+        <input type="email" id="user-email" placeholder="example@email.com" required>
+
+        <label for="user-msg">رسالتك أو استفسارك:</label>
+        <textarea id="user-msg" rows="4" placeholder="اكتب سؤالك هنا..." required></textarea>
+
+        <button type="submit" class="btn primary-btn" style="width: 100%; margin-top: 10px;">إرسال الرسالة</button>
+      </form>
+      <p id="form-status" class="strength-result"></p>
+    </section>
+  </main>
+
+  <footer>
+    <section class="tool-box" style="margin-top: 25px;">
+  <h2>تواصل معي مباشرة</h2>
+  <p class="section-desc" style="text-align: right; margin-bottom: 15px;">
+    تابع حساباتي أو تواصل معي عبر المنصات التالية:
+  </p>
+  <div class="social-links">
+    <!-- استبدل username باسم حسابك على تيك توك -->
+    <a href="https://www.tiktok.com/@5l.uq?_r=1&_t=ZS-9Bw4uA9l8bc" target="_blank" rel="noopener noreferrer" class="social-btn tiktok">
+      🎵 تيك توك
+    </a>
+
+    <!-- استبدل username باسم حسابك على إنستغرام -->
+    <a href="https://www.instagram.com/5l.xui?hvrq=Y2FzNG95eHJrNjY3" target="_blank" rel="noopener noreferrer" class="social-btn instagram">
+      📸 انستقرام
+    </a>
+
+    <!-- استبدل 967XXXXXXXXX برقمك مع رمز الدولة بدون أصفار بادئة أو علامة + -->
+    <a href="https://wa.me/967718746565" target="_blank" rel="noopener noreferrer" class="social-btn whatsapp">
+      💬 واتساب
+    </a>
+  </div>
+</section>
+
+    <p>مشروع تطوير الويب © 2026 | إعداد: م/صخر علي النمر</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

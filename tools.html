@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أدوات الحماية | CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🛡️ CyberShield</div>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="tools.html" class="active">أدوات الحماية</a></li>
+      <li><a href="contact.html">اختبر وعيك وتواصل</a></li>
+    </ul>
+    <button id="theme-toggle" class="theme-btn">🌙 الوضع الليلي</button>
+  </nav>
+
+  <main class="container">
+    <h1 class="section-title">فاحص قوة كلمة المرور الفوري</h1>
+    <p class="section-desc">اكتب أي كلمة مرور تجريبية أدناه لتحليل مدى قوتها محلياً داخل متصفحك (لا يتم إرسال أي بيانات).</p>
+
+    <div class="tool-box">
+      <div class="input-group">
+        <input type="password" id="password-input" placeholder="أدخل كلمة المرور هنا...">
+        <button type="button" id="toggle-pass" class="btn secondary-btn">إظهار</button>
+      </div>
+      <div class="strength-bar-bg">
+        <div id="strength-bar" class="strength-bar"></div>
+      </div>
+      <p id="strength-text" class="strength-result">الحالة: بانتظار الإدخال</p>
+      <ul class="rules-list">
+        <li id="rule-length">❌ 8 أحرف على الأقل</li>
+        <li id="rule-upper">❌ حرف كبير واحد على الأقل (A-Z)</li>
+        <li id="rule-number">❌ رقم واحد على الأقل (0-9)</li>
+        <li id="rule-symbol">❌ رمز خاص واحد على الأقل (!@#$%)</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <p>مشروع تطوير الويب © 2026 | إعداد: م/صخر علي النمر</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
