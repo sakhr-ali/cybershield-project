@@ -75,7 +75,7 @@ quizButtons.forEach((btn) => {
   btn.addEventListener("click", () => {
     const isCorrect = btn.getAttribute("data-correct") === "true";
     if (isCorrect) {
-      quizFeedback.textContent = "✅ إجابة صحيحة! لا تضغط أبداً على الروابط المشبوهة.";
+      quizFeedback.textContent = "✅ كفوو اجابة صحيحة! لا تضغط أبداً على الروابط المشبوهة.";
       quizFeedback.style.color = "#22c55e";
     } else {
       quizFeedback.textContent = "❌ إجابة خاطئة! هذا فخ تصيد احتيالي شائع.";
